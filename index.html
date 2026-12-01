@@ -360,7 +360,7 @@ main,footer{overflow-x:hidden;overflow-x:clip}   /* 3D layers lean out a little;
 }
 
 /* Hide the tabla and its tap prompt once the guest opens the invitation */
-.opener.tabla-dismissed .scene, .opener.tabla-dismissed .tap-guide { display: none !important; }
+.opener.tabla-dismissed .tap-guide { display: none !important; }
 </style>
 <svg aria-hidden="true" height="0" style="position:absolute" width="0">
 <symbol id="vadya" viewbox="0 0 300 70">
@@ -758,7 +758,7 @@ function floatNotes(xPct) {
   }
 }
 function strum(id, freqs, xPct) {
-  opener.classList.add("tabla-dismissed"); // remove the tabla after the first tap
+  opener.classList.add("tabla-dismissed"); // hide only the tap instruction; keep the couple-and-tabla illustration visible
   const g = document.getElementById(id);
   // Retry music on every tabla tap, including after the page was already unlocked.
   startMusic();
