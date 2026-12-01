@@ -358,6 +358,9 @@ main,footer{overflow-x:hidden;overflow-x:clip}   /* 3D layers lean out a little;
 @media (prefers-reduced-motion:reduce){
   .tap-guide-icon{animation:none}
 }
+
+/* Hide the tabla and its tap prompt once the guest opens the invitation */
+.opener.tabla-dismissed .scene, .opener.tabla-dismissed .tap-guide { display: none !important; }
 </style>
 <svg aria-hidden="true" height="0" style="position:absolute" width="0">
 <symbol id="vadya" viewbox="0 0 300 70">
@@ -542,7 +545,6 @@ main,footer{overflow-x:hidden;overflow-x:clip}   /* 3D layers lean out a little;
 <span class="dnum">01</span>
 <div class="bi mon"><span class="en">January 2027</span></div>
 <div class="bi time"><span class="en">Muhurtha<br/>9:00 – 9:50 AM</span></div>
-<div class="bi lagna"><span class="en">Anjaneya Extension, Davangere</span></div>
 </div>
 </div>
 <button aria-label="Break the coconut to reveal the wedding date" class="nut-btn" id="nutBtn" type="button">
@@ -756,6 +758,7 @@ function floatNotes(xPct) {
   }
 }
 function strum(id, freqs, xPct) {
+  opener.classList.add("tabla-dismissed"); // remove the tabla after the first tap
   const g = document.getElementById(id);
   // Retry music on every tabla tap, including after the page was already unlocked.
   startMusic();
