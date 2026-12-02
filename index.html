@@ -361,6 +361,18 @@ main,footer{overflow-x:hidden;overflow-x:clip}   /* 3D layers lean out a little;
 
 /* Hide the tabla and its tap prompt once the guest opens the invitation */
 .opener.tabla-dismissed .tap-guide { display: none !important; }
+
+/* Refined invitation typography: readable body copy with elegant display headings */
+:root{
+  --f-body: Georgia, "Times New Roman", serif;
+  --f-display: "Amita", Georgia, "Times New Roman", serif;
+}
+body{font-family:var(--f-body);letter-spacing:.012em}
+.en{font-family:var(--f-body)}
+h1,h2,h3,.section-title,.name,.couple-name,.display-title{font-family:var(--f-display)}
+.eyebrow{letter-spacing:.045em}
+button,a,.nav a{letter-spacing:.025em}
+.kn{letter-spacing:0;font-weight:400}
 </style>
 <svg aria-hidden="true" height="0" style="position:absolute" width="0">
 <symbol id="vadya" viewbox="0 0 300 70">
@@ -575,7 +587,7 @@ main,footer{overflow-x:hidden;overflow-x:clip}   /* 3D layers lean out a little;
 </div>
 </section>
 
-<section aria-labelledby="coupleH" class="couple-sec"><div class="bi bi-h"><h2 class="en" id="coupleH">The couple</h2></div><div class="person"><div class="bi who"><span class="en">Amith Kumar C.S.</span></div><div class="bi par top"><p class="en">Son of<br/>Smt. Kamala and Sri Chapparadahalli Shanthappa</p></div></div><div class="bi and"><span class="en">and</span></div><div class="person"><div class="bi who"><span class="en">Keerthi M.J.</span></div><div class="bi par top"><p class="en">Daughter of<br/>Smt. M. Latha and Sri M. Jagadeesh, Narasingapur, Sandur Taluk</p></div></div></section>
+<section aria-labelledby="coupleH" class="couple-sec"><div class="bi bi-h"><h2 class="en" id="coupleH">The couple</h2></div><div class="person"><div class="bi who"><span class="en">Dr. Amith Kumar C.S.</span></div><div class="bi par top"><p class="en">Son of<br/>Smt. Kamala and Sri Chapparadahalli Shanthappa</p></div></div><div class="bi and"><span class="en">and</span></div><div class="person"><div class="bi who"><span class="en">Dr. Keerthi M.J.</span></div><div class="bi par top"><p class="en">Daughter of<br/>Smt. M. Latha and Sri M. Jagadeesh, Narasingapur, Sandur Taluk</p></div></div></section>
 
 <section aria-labelledby="eventsH">
 <svg aria-hidden="true" class="toran vadya" viewbox="0 0 300 70"><use href="#vadya"></use></svg>
